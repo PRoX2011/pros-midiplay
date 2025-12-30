@@ -1,6 +1,6 @@
 # MIDI player for x16-PRos
 
-The simplest possible midi player for the (x16-PRos)[https://github.com/PRoX2011/x16-PRos] operating system.
+The simplest possible midi player for the [x16-PRos](https://github.com/PRoX2011/x16-PRos) operating system.
 
 The driver was NOT created by the PRos developer. 
 It was originally intended for Windows 3.1. 
